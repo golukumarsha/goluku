@@ -1,0 +1,7 @@
+()
+# print("press 1 for creating an account ")
+# print("press 2 to deposit money")
+# print("press 3 to withdraw money")
+# print("press 4 for details ")
+# print("press 5 for updating the details ")
+# print("press 6 for deleting the account")
